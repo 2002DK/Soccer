@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-10-31T11:21:22Z",
+  "generated_at": "2026-11-01T12:11:53Z",
   "league": "epl",
   "tracking_since": "2026-10-30T11:47:54Z",
-  "frozen": 9,
+  "frozen": 10,
   "scored": 0,
-  "awaiting_result": 9,
+  "awaiting_result": 10,
   "missed": 0,
   "model": {
     "accuracy": null,
@@ -23,6 +23,23 @@
   },
   "by_week": [],
   "matches": [
+    {
+      "fixture_id": "31269",
+      "kickoff": "2026-11-02T20:00:00Z",
+      "home_team": "Newcastle",
+      "away_team": "Everton",
+      "frozen_at": "2026-11-01T12:11:53Z",
+      "probabilities": {
+        "home_win": 0.4505,
+        "draw": 0.2692,
+        "away_win": 0.2802
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
     {
       "fixture_id": "31268",
       "kickoff": "2026-11-01T16:30:00Z",
