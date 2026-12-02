@@ -41,12 +41,19 @@ def download_season(league: League, year: int, force: bool = False) -> Path:
 
 
 def run(league: League, first: int | None = None, last: int | None = None, force: bool = False) -> None:
+    """Download what Understat has. xG and Understat's fixture list are optional: if the site is down
+    (it returned a holding page instead of data from November 2026), warn and carry on, and the
+    later steps fall back to football-data.co.uk (clean_data.py, fixtures.py)."""
     if not league.understat_code:
         print(f"skip  Understat has no {league.name} data")
         return
     league.raw_dir.mkdir(parents=True, exist_ok=True)
     for year in range(first or league.understat_first_season, (last or league.current_season()) + 1):
-        download_season(league, year, force=force)
+        try:
+            download_season(league, year, force=force)
+        except (requests.RequestException, ValueError, KeyError) as e:  # ValueError: not JSON
+            print(f"warning: Understat unavailable ({type(e).__name__}); skipping xG downloads, using fallbacks")
+            return
 
 
 def main() -> None:

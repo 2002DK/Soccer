@@ -4,7 +4,10 @@ Reads ml/data/<league>/raw/<division>_*.csv and writes
 ml/data/<league>/processed/matches.csv with one row per played match, sorted
 by date. Betting-odds columns are dropped; only match facts and stats are kept.
 xG is joined from the Understat files (understat_*.json in the same folder),
-so it is empty before 2014-15 and for leagues Understat doesn't cover.
+so it is empty before 2014-15 and for leagues Understat doesn't cover. When
+Understat is unavailable, xG already in the previous matches.csv is kept, and
+matches still without xG take football-data.co.uk's own xG where it has one;
+the xg_source column says which.
 """
 
 import argparse
@@ -28,6 +31,8 @@ COLUMNS = {
     "HTAG": "away_goals_ht",
     "HTR": "result_ht",
     "Referee": "referee",
+    "HxG": "fd_home_xg",  # football-data.co.uk's own xG (2026-27 on), a fallback when Understat has none
+    "AxG": "fd_away_xg",
     "HS": "home_shots",
     "AS": "away_shots",
     "HST": "home_shots_on_target",
@@ -94,6 +99,30 @@ def add_xg(matches: pd.DataFrame, xg: pd.DataFrame) -> pd.DataFrame:
     return merged
 
 
+def fill_missing_xg(matches: pd.DataFrame, league: League) -> pd.DataFrame:
+    """Fill xG Understat didn't supply this run: first from the previous matches.csv, then from football-data.co.uk."""
+    key = ["season", "home_team", "away_team"]
+    matches["xg_source"] = pd.Series("understat", index=matches.index).where(matches["home_xg"].notna())
+
+    if league.matches_path.exists():
+        prev = pd.read_csv(league.matches_path)
+        if "xg_source" not in prev.columns:
+            prev["xg_source"] = pd.Series("understat", index=prev.index).where(prev["home_xg"].notna())
+        prev = prev.dropna(subset=["home_xg"])[[*key, "home_xg", "away_xg", "xg_source"]]
+        merged = matches[key].merge(prev, on=key, how="left")
+        missing = matches["home_xg"].isna().to_numpy() & merged["home_xg"].notna().to_numpy()
+        for col in ["home_xg", "away_xg", "xg_source"]:
+            matches.loc[missing, col] = merged.loc[missing, col].to_numpy()
+
+    fd = matches["home_xg"].isna() & matches["fd_home_xg"].notna()
+    matches.loc[fd, "home_xg"] = matches.loc[fd, "fd_home_xg"]
+    matches.loc[fd, "away_xg"] = matches.loc[fd, "fd_away_xg"]
+    matches.loc[fd, "xg_source"] = "football-data"
+    if fd.any():
+        print(f"filled xG for {int(fd.sum())} matches from football-data.co.uk (Understat had none)")
+    return matches.drop(columns=["fd_home_xg", "fd_away_xg"])
+
+
 def clean(df: pd.DataFrame) -> pd.DataFrame:
     # Trailing blank lines in the source files come through as empty rows
     df = df.dropna(subset=["date", "home_team", "away_team", "result"]).copy()
@@ -118,6 +147,7 @@ def run(league: League) -> None:
 
     matches = clean(pd.concat([read_season(f) for f in files], ignore_index=True))
     matches = add_xg(matches, read_understat(league))
+    matches = fill_missing_xg(matches, league)
 
     out = league.matches_path
     out.parent.mkdir(parents=True, exist_ok=True)
