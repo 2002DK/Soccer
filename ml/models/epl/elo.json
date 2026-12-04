@@ -7,13 +7,13 @@
   "tune_squared_error": 0.15234160554596315,
   "elo_only_model": {
     "test_seasons": "2024-25 onwards",
-    "n_test": 880,
-    "accuracy": 0.4954545454545455,
-    "log_loss": 1.0147338097104996,
+    "n_test": 889,
+    "accuracy": 0.49718785151856015,
+    "log_loss": 1.0128372828368564,
     "baseline": {
-      "always_home_accuracy": 0.41704545454545455,
-      "class_prior_log_loss": 1.0835388650683178
+      "always_home_accuracy": 0.41957255343082117,
+      "class_prior_log_loss": 1.0826161637375358
     }
   },
-  "ratings_after": "2026-11-29"
+  "ratings_after": "2026-12-02"
 }
