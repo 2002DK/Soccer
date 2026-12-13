@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T21:11:19Z",
+  "generated_at": "2026-12-13T20:31:38Z",
   "league": "epl",
   "tracking_since": "2026-10-30T11:47:54Z",
-  "frozen": 38,
+  "frozen": 39,
   "scored": 29,
-  "awaiting_result": 9,
+  "awaiting_result": 10,
   "missed": 34,
   "model": {
     "accuracy": 0.4138,
@@ -38,6 +38,23 @@
     }
   ],
   "matches": [
+    {
+      "fixture_id": "31326",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "home_team": "Hull",
+      "away_team": "Tottenham",
+      "frozen_at": "2026-12-13T20:31:38Z",
+      "probabilities": {
+        "home_win": 0.4244,
+        "draw": 0.2811,
+        "away_win": 0.2945
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
     {
       "fixture_id": "31323",
       "kickoff": "2026-12-13T19:00:00Z",
@@ -141,23 +158,6 @@
       "correct": null
     },
     {
-      "fixture_id": "31327",
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home_team": "Ipswich",
-      "away_team": "Newcastle",
-      "frozen_at": "2026-12-11T22:34:48Z",
-      "probabilities": {
-        "home_win": 0.2523,
-        "draw": 0.2687,
-        "away_win": 0.479
-      },
-      "predicted": "A",
-      "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
-    },
-    {
       "fixture_id": "31325",
       "kickoff": "2026-12-12T15:00:00Z",
       "home_team": "Fulham",
@@ -167,6 +167,23 @@
         "home_win": 0.3293,
         "draw": 0.2791,
         "away_win": 0.3916
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31327",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "home_team": "Ipswich",
+      "away_team": "Newcastle",
+      "frozen_at": "2026-12-11T22:34:48Z",
+      "probabilities": {
+        "home_win": 0.2523,
+        "draw": 0.2687,
+        "away_win": 0.479
       },
       "predicted": "A",
       "top_scoreline": "1-1",
