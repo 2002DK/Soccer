@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-18T11:43:06Z",
+  "generated_at": "2026-12-22T13:05:30Z",
   "league": "epl",
   "tracking_since": "2026-10-30T11:47:54Z",
   "frozen": 49,
-  "scored": 39,
-  "awaiting_result": 10,
-  "missed": 34,
+  "scored": 48,
+  "awaiting_result": 1,
+  "missed": 39,
   "model": {
-    "accuracy": 0.4615,
-    "log_loss": 1.0483,
-    "brier": 0.6312
+    "accuracy": 0.5,
+    "log_loss": 1.0096,
+    "brier": 0.6049
   },
   "baselines": {
     "elo_only": {
-      "accuracy": 0.4872,
-      "log_loss": 1.0497,
-      "brier": 0.6319
+      "accuracy": 0.5208,
+      "log_loss": 1.0082,
+      "brier": 0.6039
     },
     "always_home": {
-      "accuracy": 0.4359
+      "accuracy": 0.4792
     }
   },
   "by_week": [
@@ -42,6 +42,13 @@
       "accuracy": 0.6,
       "log_loss": 0.9585,
       "brier": 0.5747
+    },
+    {
+      "week_from": "2026-12-15",
+      "matches": 9,
+      "accuracy": 0.6667,
+      "log_loss": 0.8416,
+      "brier": 0.4909
     }
   ],
   "matches": [
@@ -58,9 +65,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "D",
+      "score": "2-2",
+      "correct": false
     },
     {
       "fixture_id": "31338",
@@ -75,9 +82,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "2-1",
+      "correct": true
     },
     {
       "fixture_id": "31337",
@@ -92,9 +99,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "2-1",
+      "correct": true
     },
     {
       "fixture_id": "31336",
@@ -109,9 +116,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "2-1",
+      "correct": true
     },
     {
       "fixture_id": "31335",
@@ -126,9 +133,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "3-0",
+      "correct": true
     },
     {
       "fixture_id": "31334",
@@ -160,9 +167,9 @@
       },
       "predicted": "H",
       "top_scoreline": "2-0",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "4-0",
+      "correct": true
     },
     {
       "fixture_id": "31332",
@@ -177,9 +184,9 @@
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "A",
+      "score": "1-4",
+      "correct": false
     },
     {
       "fixture_id": "31330",
@@ -194,9 +201,9 @@
       },
       "predicted": "H",
       "top_scoreline": "2-0",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "D",
+      "score": "1-1",
+      "correct": false
     },
     {
       "fixture_id": "31331",
@@ -211,9 +218,9 @@
       },
       "predicted": "H",
       "top_scoreline": "2-0",
-      "result": null,
-      "score": null,
-      "correct": null
+      "result": "H",
+      "score": "3-2",
+      "correct": true
     },
     {
       "fixture_id": "31326",

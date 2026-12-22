@@ -1,257 +1,131 @@
 {
-  "generated_at": "2026-12-21T13:42:14Z",
+  "generated_at": "2026-12-22T13:05:23Z",
   "league": "epl",
   "season": "2026-27",
-  "data_through": "2026-12-14",
+  "data_through": "2026-12-21",
   "model": "Blend of an Elo-based Logistic Regression and the Dixon-Coles scoreline model",
   "window_days": 7,
   "fixtures": [
-    {
-      "id": "31334",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "home_team": "Chelsea",
-      "away_team": "Aston Villa",
-      "probabilities": {
-        "home_win": 0.4153,
-        "draw": 0.2662,
-        "away_win": 0.3185
-      },
-      "prediction": "H",
-      "why": [
-        {
-          "driver": "strength",
-          "label": "Team strength (Elo)",
-          "detail": "Chelsea 1514 v Aston Villa 1537",
-          "effect": {
-            "home_win": -0.0208,
-            "draw": -0.0003,
-            "away_win": 0.0211
-          },
-          "points": -2.1
-        },
-        {
-          "driver": "goals",
-          "label": "Attack and defence ratings",
-          "detail": "expected goals Chelsea 1.9 v Aston Villa 1.6",
-          "effect": {
-            "home_win": 0.006,
-            "draw": -0.0084,
-            "away_win": 0.0024
-          },
-          "points": 0.6
-        },
-        {
-          "driver": "league",
-          "label": "League home advantage lately",
-          "detail": "home teams won 40% of the last 380 league matches",
-          "effect": {
-            "home_win": -0.0026,
-            "draw": 0.0078,
-            "away_win": -0.0052
-          },
-          "points": -0.3
-        }
-      ],
-      "elo": {
-        "home": 1514.4,
-        "away": 1537.4
-      },
-      "scorelines": {
-        "expected_goals": {
-          "home": 1.87,
-          "away": 1.56
-        },
-        "scorelines": [
-          {
-            "home": 1,
-            "away": 1,
-            "probability": 0.1027
-          },
-          {
-            "home": 2,
-            "away": 1,
-            "probability": 0.0884
-          },
-          {
-            "home": 1,
-            "away": 2,
-            "probability": 0.0735
-          }
-        ],
-        "over_2_5": 0.6664,
-        "both_teams_score": 0.6766,
-        "grid": [
-          [
-            0.0406,
-            0.0421,
-            0.0392,
-            0.0204,
-            0.0079,
-            0.0025
-          ],
-          [
-            0.0523,
-            0.1027,
-            0.0735,
-            0.0382,
-            0.0149,
-            0.0046
-          ],
-          [
-            0.0567,
-            0.0884,
-            0.0689,
-            0.0358,
-            0.0139,
-            0.0043
-          ],
-          [
-            0.0354,
-            0.0552,
-            0.043,
-            0.0223,
-            0.0087,
-            0.0027
-          ],
-          [
-            0.0166,
-            0.0259,
-            0.0202,
-            0.0105,
-            0.0041,
-            0.0013
-          ],
-          [
-            0.0062,
-            0.0097,
-            0.0076,
-            0.0039,
-            0.0015,
-            0.0005
-          ]
-        ]
-      }
-    },
     {
       "id": "31340",
       "kickoff": "2026-12-26T15:00:00Z",
       "home_team": "Aston Villa",
       "away_team": "Leeds",
       "probabilities": {
-        "home_win": 0.4812,
-        "draw": 0.267,
-        "away_win": 0.2518
+        "home_win": 0.4845,
+        "draw": 0.2647,
+        "away_win": 0.2508
       },
       "prediction": "H",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Aston Villa 1537 v Leeds 1503",
+          "detail": "Aston Villa 1550 v Leeds 1513",
           "effect": {
-            "home_win": 0.0454,
-            "draw": -0.0089,
-            "away_win": -0.0365
+            "home_win": 0.0507,
+            "draw": -0.0112,
+            "away_win": -0.0395
           },
-          "points": 4.5
+          "points": 5.1
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
           "detail": "expected goals Aston Villa 1.5 v Leeds 1.2",
           "effect": {
-            "home_win": 0.0057,
-            "draw": 0.001,
-            "away_win": -0.0068
+            "home_win": 0.0033,
+            "draw": 0.0018,
+            "away_win": -0.0051
           },
-          "points": 0.6
+          "points": 0.3
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0033,
-            "draw": 0.0074,
-            "away_win": -0.0041
+            "home_win": -0.003,
+            "draw": 0.0066,
+            "away_win": -0.0036
           },
           "points": -0.3
         }
       ],
       "elo": {
-        "home": 1537.4,
-        "away": 1503.2
+        "home": 1549.5,
+        "away": 1513.1
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.51,
-          "away": 1.15
+          "home": 1.48,
+          "away": 1.16
         },
         "scorelines": [
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1321
+            "probability": 0.1338
           },
           {
             "home": 1,
             "away": 0,
-            "probability": 0.0947
+            "probability": 0.0945
           },
           {
             "home": 2,
             "away": 1,
-            "probability": 0.0917
+            "probability": 0.0906
           }
         ],
-        "over_2_5": 0.4972,
-        "both_teams_score": 0.5437,
+        "over_2_5": 0.4909,
+        "both_teams_score": 0.541,
         "grid": [
           [
-            0.0804,
-            0.0697,
-            0.0463,
-            0.0178,
-            0.0051,
-            0.0012
-          ],
-          [
-            0.0947,
-            0.1321,
-            0.0699,
-            0.0268,
-            0.0077,
-            0.0018
-          ],
-          [
-            0.0796,
-            0.0917,
-            0.0528,
-            0.0203,
-            0.0058,
+            0.0827,
+            0.0718,
+            0.0481,
+            0.0186,
+            0.0054,
             0.0013
           ],
           [
-            0.0401,
-            0.0462,
-            0.0266,
-            0.0102,
+            0.0945,
+            0.1338,
+            0.0711,
+            0.0275,
+            0.008,
+            0.0019
+          ],
+          [
+            0.0781,
+            0.0906,
+            0.0525,
+            0.0203,
+            0.0059,
+            0.0014
+          ],
+          [
+            0.0385,
+            0.0446,
+            0.0259,
+            0.01,
             0.0029,
             0.0007
           ],
           [
-            0.0151,
-            0.0174,
-            0.01,
-            0.0039,
+            0.0142,
+            0.0165,
+            0.0096,
+            0.0037,
             0.0011,
-            0.0003
+            0.0002
           ],
           [
-            0.0046,
-            0.0053,
-            0.003,
-            0.0012,
+            0.0042,
+            0.0049,
+            0.0028,
+            0.0011,
             0.0003,
             0.0001
           ]
@@ -264,33 +138,33 @@
       "home_team": "Coventry",
       "away_team": "Chelsea",
       "probabilities": {
-        "home_win": 0.2217,
-        "draw": 0.2558,
-        "away_win": 0.5225
+        "home_win": 0.2409,
+        "draw": 0.2628,
+        "away_win": 0.4963
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Coventry 1387 v Chelsea 1514",
+          "detail": "Coventry 1391 v Chelsea 1502",
           "effect": {
-            "home_win": -0.147,
-            "draw": 0.0008,
-            "away_win": 0.1463
+            "home_win": -0.1334,
+            "draw": 0.0048,
+            "away_win": 0.1286
           },
-          "points": 14.6
+          "points": 12.9
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Coventry 1.3 v Chelsea 2.5",
+          "detail": "expected goals Coventry 1.3 v Chelsea 2.3",
           "effect": {
-            "home_win": -0.0615,
-            "draw": -0.0198,
-            "away_win": 0.0812
+            "home_win": -0.0563,
+            "draw": -0.0161,
+            "away_win": 0.0724
           },
-          "points": 8.1
+          "points": 7.2
         },
         {
           "driver": "league",
@@ -298,88 +172,88 @@
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
             "home_win": -0.0011,
-            "draw": 0.0083,
-            "away_win": -0.0072
+            "draw": 0.0075,
+            "away_win": -0.0064
           },
-          "points": -0.7
+          "points": -0.6
         }
       ],
       "elo": {
-        "home": 1387.5,
-        "away": 1514.4
+        "home": 1391.3,
+        "away": 1502.2
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.29,
-          "away": 2.49
+          "home": 1.28,
+          "away": 2.31
         },
         "scorelines": [
           {
             "home": 1,
             "away": 2,
-            "probability": 0.0913
+            "probability": 0.0942
           },
           {
             "home": 1,
             "away": 1,
-            "probability": 0.0797
+            "probability": 0.0891
           },
           {
-            "home": 1,
-            "away": 3,
-            "probability": 0.0759
+            "home": 0,
+            "away": 2,
+            "probability": 0.0735
           }
         ],
-        "over_2_5": 0.7275,
-        "both_teams_score": 0.6702,
+        "over_2_5": 0.6955,
+        "both_teams_score": 0.6582,
         "grid": [
           [
-            0.0293,
-            0.0505,
-            0.071,
-            0.059,
-            0.0367,
-            0.0183
-          ],
-          [
-            0.023,
-            0.0797,
-            0.0913,
-            0.0759,
-            0.0473,
-            0.0236
-          ],
-          [
-            0.0189,
-            0.0471,
-            0.0587,
-            0.0488,
-            0.0304,
+            0.035,
+            0.0562,
+            0.0735,
+            0.0565,
+            0.0326,
             0.0151
           ],
           [
-            0.0081,
-            0.0202,
-            0.0252,
-            0.0209,
-            0.013,
-            0.0065
+            0.0279,
+            0.0891,
+            0.0942,
+            0.0725,
+            0.0418,
+            0.0193
           ],
           [
-            0.0026,
-            0.0065,
-            0.0081,
-            0.0067,
-            0.0042,
-            0.0021
+            0.0227,
+            0.0524,
+            0.0604,
+            0.0465,
+            0.0268,
+            0.0124
           ],
           [
-            0.0007,
-            0.0017,
+            0.0097,
+            0.0224,
+            0.0258,
+            0.0199,
+            0.0115,
+            0.0053
+          ],
+          [
+            0.0031,
+            0.0072,
+            0.0083,
+            0.0064,
+            0.0037,
+            0.0017
+          ],
+          [
+            0.0008,
+            0.0018,
             0.0021,
-            0.0017,
-            0.0011,
-            0.0005
+            0.0016,
+            0.0009,
+            0.0004
           ]
         ]
       }
@@ -390,31 +264,31 @@
       "home_team": "Crystal Palace",
       "away_team": "Arsenal",
       "probabilities": {
-        "home_win": 0.1418,
-        "draw": 0.2319,
-        "away_win": 0.6262
+        "home_win": 0.1411,
+        "draw": 0.2294,
+        "away_win": 0.6294
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Crystal Palace 1423 v Arsenal 1651",
+          "detail": "Crystal Palace 1425 v Arsenal 1655",
           "effect": {
-            "home_win": -0.2165,
-            "draw": -0.0315,
-            "away_win": 0.248
+            "home_win": -0.2186,
+            "draw": -0.0328,
+            "away_win": 0.2514
           },
-          "points": 24.8
+          "points": 25.1
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Crystal Palace 0.8 v Arsenal 1.9",
+          "detail": "expected goals Crystal Palace 0.8 v Arsenal 2.0",
           "effect": {
-            "home_win": -0.0718,
-            "draw": -0.0114,
-            "away_win": 0.0832
+            "home_win": -0.0708,
+            "draw": -0.0119,
+            "away_win": 0.0827
           },
           "points": 8.3
         },
@@ -423,86 +297,86 @@
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0003,
-            "draw": 0.0076,
-            "away_win": -0.0074
+            "home_win": -0.0002,
+            "draw": 0.0069,
+            "away_win": -0.0067
           },
           "points": -0.7
         }
       ],
       "elo": {
-        "home": 1423.4,
-        "away": 1651.4
+        "home": 1424.6,
+        "away": 1654.6
       },
       "scorelines": {
         "expected_goals": {
-          "home": 0.79,
-          "away": 1.95
+          "home": 0.82,
+          "away": 1.98
         },
         "scorelines": [
           {
             "home": 0,
             "away": 2,
-            "probability": 0.1233
+            "probability": 0.1196
           },
           {
             "home": 0,
             "away": 1,
-            "probability": 0.1179
+            "probability": 0.1117
           },
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1082
+            "probability": 0.1076
           }
         ],
-        "over_2_5": 0.5145,
-        "both_teams_score": 0.4753,
+        "over_2_5": 0.5301,
+        "both_teams_score": 0.4903,
         "grid": [
           [
-            0.0737,
-            0.1179,
-            0.1233,
-            0.0801,
-            0.039,
-            0.0152
-          ],
-          [
-            0.0423,
-            0.1082,
-            0.0969,
-            0.0629,
-            0.0306,
-            0.0119
-          ],
-          [
-            0.02,
+            0.0699,
+            0.1117,
+            0.1196,
+            0.0789,
             0.0391,
-            0.038,
-            0.0247,
-            0.012,
-            0.0047
+            0.0155
           ],
           [
-            0.0052,
-            0.0102,
-            0.01,
-            0.0065,
-            0.0031,
-            0.0012
+            0.0408,
+            0.1076,
+            0.0977,
+            0.0645,
+            0.0319,
+            0.0127
           ],
           [
-            0.001,
-            0.002,
-            0.002,
-            0.0013,
-            0.0006,
-            0.0002
+            0.0203,
+            0.0403,
+            0.0399,
+            0.0264,
+            0.0131,
+            0.0052
+          ],
+          [
+            0.0055,
+            0.011,
+            0.0109,
+            0.0072,
+            0.0036,
+            0.0014
+          ],
+          [
+            0.0011,
+            0.0022,
+            0.0022,
+            0.0015,
+            0.0007,
+            0.0003
           ],
           [
             0.0002,
-            0.0003,
-            0.0003,
+            0.0004,
+            0.0004,
             0.0002,
             0.0001,
             0.0
@@ -516,119 +390,119 @@
       "home_team": "Everton",
       "away_team": "Sunderland",
       "probabilities": {
-        "home_win": 0.4788,
-        "draw": 0.2836,
-        "away_win": 0.2376
+        "home_win": 0.4717,
+        "draw": 0.2845,
+        "away_win": 0.2437
       },
       "prediction": "H",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Everton 1477 v Sunderland 1428",
+          "detail": "Everton 1471 v Sunderland 1427",
           "effect": {
-            "home_win": 0.0475,
-            "draw": -0.0038,
-            "away_win": -0.0438
+            "home_win": 0.0403,
+            "draw": -0.0014,
+            "away_win": -0.039
           },
-          "points": 4.8
+          "points": 4.0
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0035,
-            "draw": 0.0075,
-            "away_win": -0.004
+            "home_win": -0.0031,
+            "draw": 0.0068,
+            "away_win": -0.0038
           },
           "points": -0.3
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Everton 1.2 v Sunderland 0.8",
+          "detail": "expected goals Everton 1.2 v Sunderland 0.9",
           "effect": {
-            "home_win": 0.0011,
-            "draw": 0.0126,
-            "away_win": -0.0137
+            "home_win": 0.0009,
+            "draw": 0.0118,
+            "away_win": -0.0127
           },
           "points": 0.1
         }
       ],
       "elo": {
-        "home": 1477.2,
-        "away": 1427.8
+        "home": 1470.8,
+        "away": 1426.6
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.18,
-          "away": 0.85
+          "home": 1.2,
+          "away": 0.87
         },
         "scorelines": [
           {
             "home": 1,
-            "away": 0,
-            "probability": 0.1439
+            "away": 1,
+            "probability": 0.1438
           },
           {
             "home": 1,
-            "away": 1,
-            "probability": 0.1431
+            "away": 0,
+            "probability": 0.1388
           },
           {
             "home": 0,
             "away": 0,
-            "probability": 0.1429
+            "probability": 0.1375
           }
         ],
-        "over_2_5": 0.3314,
-        "both_teams_score": 0.4077,
+        "over_2_5": 0.3438,
+        "both_teams_score": 0.4195,
         "grid": [
           [
-            0.1429,
-            0.0996,
-            0.047,
-            0.0133,
-            0.0028,
+            0.1375,
+            0.0977,
+            0.0479,
+            0.014,
+            0.0031,
             0.0005
           ],
           [
-            0.1439,
-            0.1431,
-            0.0556,
-            0.0157,
-            0.0033,
+            0.1388,
+            0.1438,
+            0.0576,
+            0.0168,
+            0.0037,
             0.0006
           ],
           [
-            0.092,
-            0.0779,
-            0.0329,
-            0.0093,
-            0.002,
-            0.0003
+            0.0906,
+            0.0792,
+            0.0346,
+            0.0101,
+            0.0022,
+            0.0004
           ],
           [
             0.0363,
-            0.0307,
-            0.013,
-            0.0037,
-            0.0008,
-            0.0001
+            0.0317,
+            0.0139,
+            0.004,
+            0.0009,
+            0.0002
           ],
           [
-            0.0107,
-            0.0091,
-            0.0038,
-            0.0011,
-            0.0002,
+            0.0109,
+            0.0095,
+            0.0042,
+            0.0012,
+            0.0003,
             0.0
           ],
           [
-            0.0025,
-            0.0022,
-            0.0009,
+            0.0026,
+            0.0023,
+            0.001,
             0.0003,
             0.0001,
             0.0
@@ -642,119 +516,119 @@
       "home_team": "Fulham",
       "away_team": "Brighton",
       "probabilities": {
-        "home_win": 0.3012,
-        "draw": 0.2811,
-        "away_win": 0.4177
+        "home_win": 0.2794,
+        "draw": 0.2781,
+        "away_win": 0.4426
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Fulham 1467 v Brighton 1554",
+          "detail": "Fulham 1457 v Brighton 1560",
           "effect": {
-            "home_win": -0.0961,
-            "draw": 0.0017,
-            "away_win": 0.0944
+            "home_win": -0.1139,
+            "draw": 0.0003,
+            "away_win": 0.1136
           },
-          "points": 9.4
+          "points": 11.4
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
           "detail": "expected goals Fulham 1.1 v Brighton 1.4",
           "effect": {
-            "home_win": -0.0328,
-            "draw": 0.0045,
-            "away_win": 0.0283
+            "home_win": -0.0373,
+            "draw": 0.0037,
+            "away_win": 0.0336
           },
-          "points": 2.8
+          "points": 3.4
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0017,
-            "draw": 0.0081,
-            "away_win": -0.0065
+            "home_win": -0.0013,
+            "draw": 0.0074,
+            "away_win": -0.0061
           },
           "points": -0.6
         }
       ],
       "elo": {
-        "home": 1467.1,
-        "away": 1553.9
+        "home": 1457.2,
+        "away": 1560.0
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.1,
-          "away": 1.37
+          "home": 1.07,
+          "away": 1.43
         },
         "scorelines": [
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1384
+            "probability": 0.1371
           },
           {
             "home": 0,
             "away": 1,
-            "probability": 0.104
+            "probability": 0.106
           },
           {
             "home": 0,
             "away": 0,
-            "probability": 0.095
+            "probability": 0.0937
           }
         ],
-        "over_2_5": 0.451,
-        "both_teams_score": 0.5108,
+        "over_2_5": 0.4556,
+        "both_teams_score": 0.5109,
         "grid": [
           [
-            0.095,
-            0.104,
-            0.0792,
-            0.0363,
-            0.0125,
-            0.0034
+            0.0937,
+            0.106,
+            0.0839,
+            0.0399,
+            0.0142,
+            0.0041
           ],
           [
-            0.0814,
-            0.1384,
-            0.0875,
-            0.0401,
-            0.0138,
-            0.0038
+            0.0766,
+            0.1371,
+            0.0897,
+            0.0427,
+            0.0152,
+            0.0044
           ],
           [
-            0.0511,
-            0.0703,
-            0.0483,
-            0.0221,
-            0.0076,
-            0.0021
-          ],
-          [
-            0.0188,
-            0.0259,
-            0.0178,
+            0.0471,
+            0.0672,
+            0.048,
+            0.0228,
             0.0082,
-            0.0028,
+            0.0023
+          ],
+          [
+            0.0168,
+            0.024,
+            0.0171,
+            0.0081,
+            0.0029,
             0.0008
           ],
           [
-            0.0052,
-            0.0071,
-            0.0049,
-            0.0023,
+            0.0045,
+            0.0064,
+            0.0046,
+            0.0022,
             0.0008,
             0.0002
           ],
           [
-            0.0011,
-            0.0016,
-            0.0011,
+            0.001,
+            0.0014,
+            0.001,
             0.0005,
             0.0002,
             0.0
@@ -768,54 +642,54 @@
       "home_team": "Hull",
       "away_team": "Liverpool",
       "probabilities": {
-        "home_win": 0.3254,
-        "draw": 0.2825,
-        "away_win": 0.3921
+        "home_win": 0.314,
+        "draw": 0.2803,
+        "away_win": 0.4057
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Hull 1473 v Liverpool 1565",
+          "detail": "Hull 1469 v Liverpool 1570",
           "effect": {
-            "home_win": -0.1002,
-            "draw": 0.0005,
-            "away_win": 0.0996
+            "home_win": -0.1094,
+            "draw": -0.0005,
+            "away_win": 0.1099
           },
-          "points": 10.0
+          "points": 11.0
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0016,
-            "draw": 0.0081,
-            "away_win": -0.0065
+            "home_win": -0.0013,
+            "draw": 0.0073,
+            "away_win": -0.0061
           },
-          "points": -0.7
+          "points": -0.6
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
           "detail": "expected goals Hull 1.3 v Liverpool 1.1",
           "effect": {
-            "home_win": -0.0046,
-            "draw": 0.0072,
-            "away_win": -0.0025
+            "home_win": -0.0071,
+            "draw": 0.0067,
+            "away_win": 0.0004
           },
-          "points": -0.3
+          "points": 0.0
         }
       ],
       "elo": {
-        "home": 1473.0,
-        "away": 1565.2
+        "home": 1469.3,
+        "away": 1569.8
       },
       "scorelines": {
         "expected_goals": {
           "home": 1.28,
-          "away": 1.06
+          "away": 1.11
         },
         "scorelines": [
           {
@@ -826,63 +700,63 @@
           {
             "home": 1,
             "away": 0,
-            "probability": 0.1114
+            "probability": 0.1058
           },
           {
             "home": 0,
             "away": 0,
-            "probability": 0.1073
+            "probability": 0.1038
           }
         ],
-        "over_2_5": 0.416,
-        "both_teams_score": 0.4845,
+        "over_2_5": 0.4267,
+        "both_teams_score": 0.4951,
         "grid": [
           [
-            0.1073,
-            0.0903,
-            0.0541,
-            0.0192,
-            0.0051,
-            0.0011
+            0.1038,
+            0.0899,
+            0.0563,
+            0.0208,
+            0.0058,
+            0.0013
           ],
           [
-            0.1114,
+            0.1058,
             0.1421,
-            0.0694,
-            0.0246,
-            0.0065,
-            0.0014
+            0.0721,
+            0.0266,
+            0.0074,
+            0.0016
           ],
           [
-            0.0788,
-            0.0838,
-            0.0445,
-            0.0158,
-            0.0042,
-            0.0009
+            0.0753,
+            0.0833,
+            0.0461,
+            0.017,
+            0.0047,
+            0.001
           ],
           [
-            0.0337,
-            0.0358,
-            0.019,
-            0.0067,
-            0.0018,
+            0.0321,
+            0.0355,
+            0.0197,
+            0.0073,
+            0.002,
             0.0004
           ],
           [
-            0.0108,
-            0.0115,
-            0.0061,
-            0.0022,
+            0.0103,
+            0.0114,
+            0.0063,
+            0.0023,
             0.0006,
             0.0001
           ],
           [
-            0.0028,
+            0.0026,
             0.0029,
             0.0016,
             0.0006,
-            0.0001,
+            0.0002,
             0.0
           ]
         ]
@@ -894,31 +768,31 @@
       "home_team": "Ipswich",
       "away_team": "Brentford",
       "probabilities": {
-        "home_win": 0.175,
-        "draw": 0.2455,
-        "away_win": 0.5795
+        "home_win": 0.1813,
+        "draw": 0.2485,
+        "away_win": 0.5702
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Ipswich 1378 v Brentford 1557",
+          "detail": "Ipswich 1372 v Brentford 1540",
           "effect": {
-            "home_win": -0.189,
-            "draw": -0.0129,
-            "away_win": 0.2019
+            "home_win": -0.1829,
+            "draw": -0.0085,
+            "away_win": 0.1914
           },
-          "points": 20.2
+          "points": 19.1
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Ipswich 1.0 v Brentford 2.2",
+          "detail": "expected goals Ipswich 1.1 v Brentford 2.3",
           "effect": {
-            "home_win": -0.0661,
-            "draw": -0.0164,
-            "away_win": 0.0825
+            "home_win": -0.0664,
+            "draw": -0.0171,
+            "away_win": 0.0835
           },
           "points": 8.3
         },
@@ -928,86 +802,86 @@
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
             "home_win": -0.0006,
-            "draw": 0.0081,
-            "away_win": -0.0075
+            "draw": 0.0074,
+            "away_win": -0.0068
           },
           "points": -0.7
         }
       ],
       "elo": {
-        "home": 1378.3,
-        "away": 1556.7
+        "home": 1372.3,
+        "away": 1539.9
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.05,
-          "away": 2.24
+          "home": 1.06,
+          "away": 2.28
         },
         "scorelines": [
           {
             "home": 1,
             "away": 2,
-            "probability": 0.0981
+            "probability": 0.0977
           },
           {
             "home": 1,
             "away": 1,
-            "probability": 0.0951
+            "probability": 0.0936
           },
           {
             "home": 0,
             "away": 2,
-            "probability": 0.0936
+            "probability": 0.0925
           }
         ],
-        "over_2_5": 0.6392,
-        "both_teams_score": 0.5884,
+        "over_2_5": 0.6473,
+        "both_teams_score": 0.5931,
         "grid": [
           [
-            0.0448,
-            0.0757,
-            0.0936,
-            0.07,
-            0.0393,
-            0.0176
-          ],
-          [
-            0.0313,
-            0.0951,
-            0.0981,
+            0.0435,
             0.0734,
-            0.0412,
-            0.0185
+            0.0925,
+            0.0703,
+            0.04,
+            0.0182
           ],
           [
-            0.0204,
-            0.0458,
-            0.0514,
-            0.0385,
-            0.0216,
-            0.0097
+            0.0298,
+            0.0936,
+            0.0977,
+            0.0742,
+            0.0422,
+            0.0192
           ],
           [
-            0.0071,
-            0.016,
-            0.018,
-            0.0134,
-            0.0075,
-            0.0034
+            0.0199,
+            0.0453,
+            0.0516,
+            0.0392,
+            0.0223,
+            0.0102
           ],
           [
-            0.0019,
+            0.007,
+            0.0159,
+            0.0181,
+            0.0138,
+            0.0078,
+            0.0036
+          ],
+          [
+            0.0018,
             0.0042,
-            0.0047,
-            0.0035,
-            0.002,
+            0.0048,
+            0.0036,
+            0.0021,
             0.0009
           ],
           [
             0.0004,
             0.0009,
             0.001,
-            0.0007,
+            0.0008,
             0.0004,
             0.0002
           ]
@@ -1020,60 +894,60 @@
       "home_team": "Man United",
       "away_team": "Nott'm Forest",
       "probabilities": {
-        "home_win": 0.4261,
-        "draw": 0.2768,
-        "away_win": 0.2971
+        "home_win": 0.4153,
+        "draw": 0.2769,
+        "away_win": 0.3078
       },
       "prediction": "H",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Man United 1478 v Nott'm Forest 1478",
+          "detail": "Man United 1475 v Nott'm Forest 1485",
           "effect": {
-            "home_win": -0.0049,
-            "draw": 0.0025,
-            "away_win": 0.0023
+            "home_win": -0.0161,
+            "draw": 0.0039,
+            "away_win": 0.0122
           },
-          "points": -0.5
+          "points": -1.6
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0029,
-            "draw": 0.0078,
-            "away_win": -0.0049
+            "home_win": -0.0024,
+            "draw": 0.0071,
+            "away_win": -0.0047
           },
-          "points": -0.3
+          "points": -0.2
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Man United 1.5 v Nott'm Forest 1.3",
+          "detail": "expected goals Man United 1.6 v Nott'm Forest 1.3",
           "effect": {
-            "home_win": 0.0008,
-            "draw": -0.0005,
-            "away_win": -0.0003
+            "home_win": 0.0009,
+            "draw": -0.0011,
+            "away_win": 0.0002
           },
           "points": 0.1
         }
       ],
       "elo": {
-        "home": 1478.1,
-        "away": 1478.4
+        "home": 1474.8,
+        "away": 1484.8
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.54,
-          "away": 1.27
+          "home": 1.56,
+          "away": 1.3
         },
         "scorelines": [
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1281
+            "probability": 0.1269
           },
           {
             "home": 2,
@@ -1083,57 +957,57 @@
           {
             "home": 1,
             "away": 0,
-            "probability": 0.0822
+            "probability": 0.0789
           }
         ],
-        "over_2_5": 0.5329,
-        "both_teams_score": 0.5755,
+        "over_2_5": 0.5439,
+        "both_teams_score": 0.5846,
         "grid": [
           [
-            0.0706,
-            0.0662,
-            0.0487,
-            0.0206,
-            0.0066,
-            0.0017
+            0.0681,
+            0.064,
+            0.0484,
+            0.021,
+            0.0068,
+            0.0018
           ],
           [
-            0.0822,
-            0.1281,
-            0.0749,
-            0.0318,
-            0.0101,
-            0.0026
+            0.0789,
+            0.1269,
+            0.0755,
+            0.0327,
+            0.0106,
+            0.0028
           ],
           [
-            0.0712,
+            0.0697,
             0.0906,
-            0.0576,
-            0.0244,
-            0.0078,
-            0.002
+            0.0588,
+            0.0255,
+            0.0083,
+            0.0021
           ],
           [
-            0.0365,
-            0.0464,
-            0.0295,
-            0.0125,
-            0.004,
-            0.001
+            0.0362,
+            0.047,
+            0.0305,
+            0.0132,
+            0.0043,
+            0.0011
           ],
           [
-            0.014,
-            0.0179,
-            0.0114,
-            0.0048,
-            0.0015,
+            0.0141,
+            0.0183,
+            0.0119,
+            0.0051,
+            0.0017,
             0.0004
           ],
           [
-            0.0043,
-            0.0055,
-            0.0035,
-            0.0015,
+            0.0044,
+            0.0057,
+            0.0037,
+            0.0016,
             0.0005,
             0.0001
           ]
@@ -1146,121 +1020,121 @@
       "home_team": "Newcastle",
       "away_team": "Man City",
       "probabilities": {
-        "home_win": 0.2797,
-        "draw": 0.2642,
-        "away_win": 0.4561
+        "home_win": 0.2983,
+        "draw": 0.2632,
+        "away_win": 0.4385
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Newcastle 1505 v Man City 1617",
+          "detail": "Newcastle 1522 v Man City 1621",
           "effect": {
-            "home_win": -0.1127,
-            "draw": -0.0049,
-            "away_win": 0.1175
+            "home_win": -0.0972,
+            "draw": -0.0053,
+            "away_win": 0.1025
           },
-          "points": 11.8
+          "points": 10.3
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
           "detail": "expected goals Newcastle 1.3 v Man City 1.8",
           "effect": {
-            "home_win": -0.0378,
-            "draw": -0.0057,
-            "away_win": 0.0435
+            "home_win": -0.035,
+            "draw": -0.0056,
+            "away_win": 0.0406
           },
-          "points": 4.3
+          "points": 4.1
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0014,
-            "draw": 0.008,
-            "away_win": -0.0067
+            "home_win": -0.0013,
+            "draw": 0.0072,
+            "away_win": -0.0059
           },
-          "points": -0.7
+          "points": -0.6
         }
       ],
       "elo": {
-        "home": 1505.5,
-        "away": 1617.1
+        "home": 1522.3,
+        "away": 1620.7
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.31,
-          "away": 1.79
+          "home": 1.34,
+          "away": 1.78
         },
         "scorelines": [
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1149
+            "probability": 0.1147
           },
           {
             "home": 1,
             "away": 2,
-            "probability": 0.0947
+            "probability": 0.0937
           },
           {
-            "home": 0,
-            "away": 2,
-            "probability": 0.0725
+            "home": 2,
+            "away": 1,
+            "probability": 0.0706
           }
         ],
-        "over_2_5": 0.5986,
-        "both_teams_score": 0.617,
+        "over_2_5": 0.6045,
+        "both_teams_score": 0.6243,
         "grid": [
           [
-            0.0544,
-            0.0716,
-            0.0725,
-            0.0433,
-            0.0194,
-            0.007
+            0.0535,
+            0.0687,
+            0.0698,
+            0.0415,
+            0.0185,
+            0.0066
           ],
           [
-            0.0496,
-            0.1149,
-            0.0947,
-            0.0566,
-            0.0254,
-            0.0091
+            0.0494,
+            0.1147,
+            0.0937,
+            0.0557,
+            0.0248,
+            0.0089
           ],
           [
-            0.0384,
-            0.0689,
-            0.0618,
-            0.0369,
-            0.0166,
+            0.0396,
+            0.0706,
+            0.0629,
+            0.0374,
+            0.0167,
             0.0059
           ],
           [
+            0.0177,
+            0.0316,
+            0.0282,
             0.0167,
-            0.03,
-            0.0269,
-            0.0161,
-            0.0072,
-            0.0026
+            0.0075,
+            0.0027
           ],
           [
-            0.0055,
-            0.0098,
-            0.0088,
-            0.0052,
-            0.0024,
-            0.0008
+            0.0059,
+            0.0106,
+            0.0095,
+            0.0056,
+            0.0025,
+            0.0009
           ],
           [
-            0.0014,
-            0.0026,
-            0.0023,
-            0.0014,
-            0.0006,
+            0.0016,
+            0.0028,
+            0.0025,
+            0.0015,
+            0.0007,
             0.0002
           ]
         ]
@@ -1272,120 +1146,120 @@
       "home_team": "Tottenham",
       "away_team": "Bournemouth",
       "probabilities": {
-        "home_win": 0.3519,
-        "draw": 0.2788,
-        "away_win": 0.3692
+        "home_win": 0.3513,
+        "draw": 0.2793,
+        "away_win": 0.3694
       },
       "prediction": "A",
       "why": [
         {
           "driver": "strength",
           "label": "Team strength (Elo)",
-          "detail": "Tottenham 1473 v Bournemouth 1531",
+          "detail": "Tottenham 1469 v Bournemouth 1527",
           "effect": {
-            "home_win": -0.0659,
-            "draw": 0.0037,
-            "away_win": 0.0622
+            "home_win": -0.0681,
+            "draw": 0.0042,
+            "away_win": 0.0639
           },
-          "points": 6.2
+          "points": 6.4
         },
         {
           "driver": "goals",
           "label": "Attack and defence ratings",
-          "detail": "expected goals Tottenham 1.4 v Bournemouth 1.4",
+          "detail": "expected goals Tottenham 1.4 v Bournemouth 1.3",
           "effect": {
-            "home_win": -0.0123,
-            "draw": 0.0003,
-            "away_win": 0.012
+            "home_win": -0.0111,
+            "draw": 0.001,
+            "away_win": 0.0101
           },
-          "points": 1.2
+          "points": 1.0
         },
         {
           "driver": "league",
           "label": "League home advantage lately",
           "detail": "home teams won 40% of the last 380 league matches",
           "effect": {
-            "home_win": -0.0021,
-            "draw": 0.0081,
-            "away_win": -0.006
+            "home_win": -0.0018,
+            "draw": 0.0073,
+            "away_win": -0.0055
           },
           "points": -0.6
         }
       ],
       "elo": {
-        "home": 1473.3,
-        "away": 1531.1
+        "home": 1468.7,
+        "away": 1527.4
       },
       "scorelines": {
         "expected_goals": {
-          "home": 1.42,
-          "away": 1.38
+          "home": 1.41,
+          "away": 1.35
         },
         "scorelines": [
           {
             "home": 1,
             "away": 1,
-            "probability": 0.1297
+            "probability": 0.1316
           },
           {
             "home": 2,
             "away": 1,
-            "probability": 0.0846
+            "probability": 0.085
           },
           {
             "home": 1,
             "away": 2,
-            "probability": 0.0822
+            "probability": 0.0812
           }
         ],
-        "over_2_5": 0.53,
-        "both_teams_score": 0.5776,
+        "over_2_5": 0.5199,
+        "both_teams_score": 0.5701,
         "grid": [
           [
-            0.0714,
-            0.0735,
-            0.0579,
-            0.0266,
-            0.0092,
-            0.0025
+            0.0746,
+            0.0746,
+            0.0576,
+            0.0258,
+            0.0087,
+            0.0023
           ],
           [
-            0.076,
-            0.1297,
-            0.0822,
-            0.0378,
-            0.013,
-            0.0036
+            0.0786,
+            0.1316,
+            0.0812,
+            0.0364,
+            0.0123,
+            0.0033
           ],
           [
-            0.0614,
-            0.0846,
-            0.0583,
-            0.0268,
-            0.0092,
-            0.0025
+            0.0631,
+            0.085,
+            0.0572,
+            0.0257,
+            0.0086,
+            0.0023
           ],
           [
-            0.029,
-            0.04,
-            0.0276,
-            0.0127,
-            0.0044,
-            0.0012
+            0.0297,
+            0.0399,
+            0.0269,
+            0.0121,
+            0.0041,
+            0.0011
           ],
           [
-            0.0103,
-            0.0142,
-            0.0098,
-            0.0045,
-            0.0016,
+            0.0105,
+            0.0141,
+            0.0095,
+            0.0043,
+            0.0014,
             0.0004
           ],
           [
             0.0029,
             0.004,
-            0.0028,
-            0.0013,
+            0.0027,
+            0.0012,
             0.0004,
             0.0001
           ]
