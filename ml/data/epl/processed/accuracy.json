@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T13:05:30Z",
+  "generated_at": "2026-12-25T12:46:23Z",
   "league": "epl",
   "tracking_since": "2026-10-30T11:47:54Z",
-  "frozen": 49,
+  "frozen": 56,
   "scored": 48,
-  "awaiting_result": 1,
+  "awaiting_result": 8,
   "missed": 39,
   "model": {
     "accuracy": 0.5,
@@ -53,32 +53,236 @@
   ],
   "matches": [
     {
-      "fixture_id": "31339",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Sunderland",
-      "away_team": "Crystal Palace",
-      "frozen_at": "2026-12-18T11:43:06Z",
+      "fixture_id": "31347",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home_team": "Newcastle",
+      "away_team": "Man City",
+      "frozen_at": "2026-12-25T12:46:23Z",
       "probabilities": {
-        "home_win": 0.4134,
-        "draw": 0.2899,
-        "away_win": 0.2967
+        "home_win": 0.2983,
+        "draw": 0.2632,
+        "away_win": 0.4385
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31349",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home_team": "Hull",
+      "away_team": "Liverpool",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.314,
+        "draw": 0.2803,
+        "away_win": 0.4057
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31348",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home_team": "Tottenham",
+      "away_team": "Bournemouth",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.3513,
+        "draw": 0.2793,
+        "away_win": 0.3694
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31345",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home_team": "Ipswich",
+      "away_team": "Brentford",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.1813,
+        "draw": 0.2485,
+        "away_win": 0.5702
+      },
+      "predicted": "A",
+      "top_scoreline": "1-2",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31344",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brighton",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.2794,
+        "draw": 0.2781,
+        "away_win": 0.4426
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31343",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.4717,
+        "draw": 0.2845,
+        "away_win": 0.2437
       },
       "predicted": "H",
       "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31340",
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds",
+      "frozen_at": "2026-12-25T12:46:23Z",
+      "probabilities": {
+        "home_win": 0.4845,
+        "draw": 0.2647,
+        "away_win": 0.2508
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31335",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Leeds",
+      "away_team": "Fulham",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.4762,
+        "draw": 0.2775,
+        "away_win": 0.2463
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": "H",
+      "score": "3-0",
+      "correct": true
+    },
+    {
+      "fixture_id": "31331",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Arsenal",
+      "away_team": "Man United",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.7006,
+        "draw": 0.1954,
+        "away_win": 0.104
+      },
+      "predicted": "H",
+      "top_scoreline": "2-0",
+      "result": "H",
+      "score": "3-2",
+      "correct": true
+    },
+    {
+      "fixture_id": "31330",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Bournemouth",
+      "away_team": "Coventry",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.6534,
+        "draw": 0.2158,
+        "away_win": 0.1309
+      },
+      "predicted": "H",
+      "top_scoreline": "2-0",
       "result": "D",
-      "score": "2-2",
+      "score": "1-1",
       "correct": false
     },
     {
-      "fixture_id": "31338",
+      "fixture_id": "31332",
       "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Nott'm Forest",
-      "away_team": "Everton",
+      "home_team": "Brentford",
+      "away_team": "Newcastle",
       "frozen_at": "2026-12-18T11:43:06Z",
       "probabilities": {
-        "home_win": 0.4267,
-        "draw": 0.2852,
-        "away_win": 0.288
+        "home_win": 0.5134,
+        "draw": 0.2552,
+        "away_win": 0.2314
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": "A",
+      "score": "1-4",
+      "correct": false
+    },
+    {
+      "fixture_id": "31333",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Brighton",
+      "away_team": "Ipswich",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.6968,
+        "draw": 0.199,
+        "away_win": 0.1042
+      },
+      "predicted": "H",
+      "top_scoreline": "2-0",
+      "result": "H",
+      "score": "4-0",
+      "correct": true
+    },
+    {
+      "fixture_id": "31334",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Chelsea",
+      "away_team": "Aston Villa",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.4153,
+        "draw": 0.2662,
+        "away_win": 0.3185
+      },
+      "predicted": "H",
+      "top_scoreline": "1-1",
+      "result": null,
+      "score": null,
+      "correct": null
+    },
+    {
+      "fixture_id": "31336",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Tottenham",
+      "frozen_at": "2026-12-18T11:43:06Z",
+      "probabilities": {
+        "home_win": 0.5822,
+        "draw": 0.2395,
+        "away_win": 0.1783
       },
       "predicted": "H",
       "top_scoreline": "1-1",
@@ -104,15 +308,15 @@
       "correct": true
     },
     {
-      "fixture_id": "31336",
+      "fixture_id": "31338",
       "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Liverpool",
-      "away_team": "Tottenham",
+      "home_team": "Nott'm Forest",
+      "away_team": "Everton",
       "frozen_at": "2026-12-18T11:43:06Z",
       "probabilities": {
-        "home_win": 0.5822,
-        "draw": 0.2395,
-        "away_win": 0.1783
+        "home_win": 0.4267,
+        "draw": 0.2852,
+        "away_win": 0.288
       },
       "predicted": "H",
       "top_scoreline": "1-1",
@@ -121,106 +325,21 @@
       "correct": true
     },
     {
-      "fixture_id": "31335",
+      "fixture_id": "31339",
       "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Leeds",
-      "away_team": "Fulham",
+      "home_team": "Sunderland",
+      "away_team": "Crystal Palace",
       "frozen_at": "2026-12-18T11:43:06Z",
       "probabilities": {
-        "home_win": 0.4762,
-        "draw": 0.2775,
-        "away_win": 0.2463
+        "home_win": 0.4134,
+        "draw": 0.2899,
+        "away_win": 0.2967
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": "H",
-      "score": "3-0",
-      "correct": true
-    },
-    {
-      "fixture_id": "31334",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Chelsea",
-      "away_team": "Aston Villa",
-      "frozen_at": "2026-12-18T11:43:06Z",
-      "probabilities": {
-        "home_win": 0.4153,
-        "draw": 0.2662,
-        "away_win": 0.3185
-      },
-      "predicted": "H",
-      "top_scoreline": "1-1",
-      "result": null,
-      "score": null,
-      "correct": null
-    },
-    {
-      "fixture_id": "31333",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Brighton",
-      "away_team": "Ipswich",
-      "frozen_at": "2026-12-18T11:43:06Z",
-      "probabilities": {
-        "home_win": 0.6968,
-        "draw": 0.199,
-        "away_win": 0.1042
-      },
-      "predicted": "H",
-      "top_scoreline": "2-0",
-      "result": "H",
-      "score": "4-0",
-      "correct": true
-    },
-    {
-      "fixture_id": "31332",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Brentford",
-      "away_team": "Newcastle",
-      "frozen_at": "2026-12-18T11:43:06Z",
-      "probabilities": {
-        "home_win": 0.5134,
-        "draw": 0.2552,
-        "away_win": 0.2314
-      },
-      "predicted": "H",
-      "top_scoreline": "1-1",
-      "result": "A",
-      "score": "1-4",
-      "correct": false
-    },
-    {
-      "fixture_id": "31330",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Bournemouth",
-      "away_team": "Coventry",
-      "frozen_at": "2026-12-18T11:43:06Z",
-      "probabilities": {
-        "home_win": 0.6534,
-        "draw": 0.2158,
-        "away_win": 0.1309
-      },
-      "predicted": "H",
-      "top_scoreline": "2-0",
       "result": "D",
-      "score": "1-1",
+      "score": "2-2",
       "correct": false
-    },
-    {
-      "fixture_id": "31331",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "home_team": "Arsenal",
-      "away_team": "Man United",
-      "frozen_at": "2026-12-18T11:43:06Z",
-      "probabilities": {
-        "home_win": 0.7006,
-        "draw": 0.1954,
-        "away_win": 0.104
-      },
-      "predicted": "H",
-      "top_scoreline": "2-0",
-      "result": "H",
-      "score": "3-2",
-      "correct": true
     },
     {
       "fixture_id": "31326",
@@ -342,6 +461,23 @@
       "correct": false
     },
     {
+      "fixture_id": "31325",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "frozen_at": "2026-12-11T22:34:48Z",
+      "probabilities": {
+        "home_win": 0.3293,
+        "draw": 0.2791,
+        "away_win": 0.3916
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": "A",
+      "score": "0-2",
+      "correct": true
+    },
+    {
       "fixture_id": "31328",
       "kickoff": "2026-12-12T15:00:00Z",
       "home_team": "Liverpool",
@@ -376,40 +512,6 @@
       "correct": true
     },
     {
-      "fixture_id": "31325",
-      "kickoff": "2026-12-12T15:00:00Z",
-      "home_team": "Fulham",
-      "away_team": "Brentford",
-      "frozen_at": "2026-12-11T22:34:48Z",
-      "probabilities": {
-        "home_win": 0.3293,
-        "draw": 0.2791,
-        "away_win": 0.3916
-      },
-      "predicted": "A",
-      "top_scoreline": "1-1",
-      "result": "A",
-      "score": "0-2",
-      "correct": true
-    },
-    {
-      "fixture_id": "31317",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "home_team": "Man United",
-      "away_team": "Coventry",
-      "frozen_at": "2026-12-04T06:29:58Z",
-      "probabilities": {
-        "home_win": 0.5449,
-        "draw": 0.2482,
-        "away_win": 0.207
-      },
-      "predicted": "H",
-      "top_scoreline": "2-1",
-      "result": "H",
-      "score": "3-1",
-      "correct": true
-    },
-    {
       "fixture_id": "31313",
       "kickoff": "2026-12-05T15:00:00Z",
       "home_team": "Tottenham",
@@ -424,23 +526,6 @@
       "top_scoreline": "0-1",
       "result": "D",
       "score": "1-1",
-      "correct": false
-    },
-    {
-      "fixture_id": "31312",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "home_team": "Nott'm Forest",
-      "away_team": "Brighton",
-      "frozen_at": "2026-12-04T06:29:58Z",
-      "probabilities": {
-        "home_win": 0.3278,
-        "draw": 0.274,
-        "away_win": 0.3982
-      },
-      "predicted": "A",
-      "top_scoreline": "1-1",
-      "result": "D",
-      "score": "0-0",
       "correct": false
     },
     {
@@ -459,6 +544,23 @@
       "result": "A",
       "score": "0-1",
       "correct": false
+    },
+    {
+      "fixture_id": "31317",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home_team": "Man United",
+      "away_team": "Coventry",
+      "frozen_at": "2026-12-04T06:29:58Z",
+      "probabilities": {
+        "home_win": 0.5449,
+        "draw": 0.2482,
+        "away_win": 0.207
+      },
+      "predicted": "H",
+      "top_scoreline": "2-1",
+      "result": "H",
+      "score": "3-1",
+      "correct": true
     },
     {
       "fixture_id": "31318",
@@ -563,6 +665,23 @@
       "correct": false
     },
     {
+      "fixture_id": "31312",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home_team": "Nott'm Forest",
+      "away_team": "Brighton",
+      "frozen_at": "2026-12-04T06:29:58Z",
+      "probabilities": {
+        "home_win": 0.3278,
+        "draw": 0.274,
+        "away_win": 0.3982
+      },
+      "predicted": "A",
+      "top_scoreline": "1-1",
+      "result": "D",
+      "score": "0-0",
+      "correct": false
+    },
+    {
       "fixture_id": "31309",
       "kickoff": "2026-12-03T20:00:00Z",
       "home_team": "Tottenham",
@@ -597,21 +716,21 @@
       "correct": true
     },
     {
-      "fixture_id": "31308",
+      "fixture_id": "31300",
       "kickoff": "2026-12-02T20:15:00Z",
-      "home_team": "Newcastle",
-      "away_team": "Man United",
+      "home_team": "Bournemouth",
+      "away_team": "Brighton",
       "frozen_at": "2026-12-02T15:33:15Z",
       "probabilities": {
-        "home_win": 0.4618,
-        "draw": 0.2583,
-        "away_win": 0.2798
+        "home_win": 0.4412,
+        "draw": 0.2571,
+        "away_win": 0.3017
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": "H",
-      "score": "2-1",
-      "correct": true
+      "result": "D",
+      "score": "0-0",
+      "correct": false
     },
     {
       "fixture_id": "31302",
@@ -631,35 +750,52 @@
       "correct": false
     },
     {
-      "fixture_id": "31300",
+      "fixture_id": "31308",
       "kickoff": "2026-12-02T20:15:00Z",
-      "home_team": "Bournemouth",
-      "away_team": "Brighton",
+      "home_team": "Newcastle",
+      "away_team": "Man United",
       "frozen_at": "2026-12-02T15:33:15Z",
       "probabilities": {
-        "home_win": 0.4412,
-        "draw": 0.2571,
-        "away_win": 0.3017
+        "home_win": 0.4618,
+        "draw": 0.2583,
+        "away_win": 0.2798
       },
       "predicted": "H",
       "top_scoreline": "1-1",
-      "result": "D",
-      "score": "0-0",
-      "correct": false
+      "result": "H",
+      "score": "2-1",
+      "correct": true
     },
     {
-      "fixture_id": "31303",
+      "fixture_id": "31307",
       "kickoff": "2026-12-02T19:30:00Z",
-      "home_team": "Chelsea",
-      "away_team": "Crystal Palace",
+      "home_team": "Man City",
+      "away_team": "Leeds",
       "frozen_at": "2026-12-02T15:33:15Z",
       "probabilities": {
-        "home_win": 0.5445,
-        "draw": 0.2473,
-        "away_win": 0.2082
+        "home_win": 0.6172,
+        "draw": 0.2214,
+        "away_win": 0.1614
       },
       "predicted": "H",
       "top_scoreline": "1-1",
+      "result": "H",
+      "score": "2-0",
+      "correct": true
+    },
+    {
+      "fixture_id": "31306",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Sunderland",
+      "frozen_at": "2026-12-02T15:33:15Z",
+      "probabilities": {
+        "home_win": 0.6596,
+        "draw": 0.2136,
+        "away_win": 0.1268
+      },
+      "predicted": "H",
+      "top_scoreline": "1-0",
       "result": "H",
       "score": "2-1",
       "correct": true
@@ -682,37 +818,20 @@
       "correct": false
     },
     {
-      "fixture_id": "31306",
+      "fixture_id": "31303",
       "kickoff": "2026-12-02T19:30:00Z",
-      "home_team": "Liverpool",
-      "away_team": "Sunderland",
+      "home_team": "Chelsea",
+      "away_team": "Crystal Palace",
       "frozen_at": "2026-12-02T15:33:15Z",
       "probabilities": {
-        "home_win": 0.6596,
-        "draw": 0.2136,
-        "away_win": 0.1268
-      },
-      "predicted": "H",
-      "top_scoreline": "1-0",
-      "result": "H",
-      "score": "2-1",
-      "correct": true
-    },
-    {
-      "fixture_id": "31307",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "home_team": "Man City",
-      "away_team": "Leeds",
-      "frozen_at": "2026-12-02T15:33:15Z",
-      "probabilities": {
-        "home_win": 0.6172,
-        "draw": 0.2214,
-        "away_win": 0.1614
+        "home_win": 0.5445,
+        "draw": 0.2473,
+        "away_win": 0.2082
       },
       "predicted": "H",
       "top_scoreline": "1-1",
       "result": "H",
-      "score": "2-0",
+      "score": "2-1",
       "correct": true
     },
     {
